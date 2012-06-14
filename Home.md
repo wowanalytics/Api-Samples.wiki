@@ -3,7 +3,7 @@
 
 ----------
 
-[Setup](Setup)
+[Setup](/Setup)
 
 [Api Authentication](Authentication)
 
