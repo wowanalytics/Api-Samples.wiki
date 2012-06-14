@@ -3,12 +3,12 @@
 
 ----------
 
-[Setup](/Setup)
+[[Setup]]
 
-[Api Authentication](Authentication)
+[[Api Authentication]]
 
-[Return Types](Return-Types)
+[[Return Types]]
 
-[Api Methods](Api-Methods)
+[[Api Methods]]
 
-[Samples](Samples)
+[[Samples]]
