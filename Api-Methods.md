@@ -22,7 +22,7 @@ This method returns a list of clients that you have access to. The return will l
 The *Data* type is a list of clients containing the client id and the client name.
 
 >####/clients/detail/{Client Id}
-This method returns the details about the selected client. The return will look like the following
+This method returns details about the selected client. The return will look like the following
 
 	{"Data":
 		{
@@ -38,7 +38,7 @@ This method returns the details about the selected client. The return will look 
 The leads namespace handlies information about leads.
 
 >####/leads/latest/{clientId}/{minutes}/{numberToGet}
-This method gets the latest leads within the supplied number of miniutes. The **Max** allowed number of minutes is 60. The response will be return a list of leads as follows
+This method gets the latest leads within the supplied number of miniutes. The **Max** allowed number of minutes is 60. The response will return a list of leads as follows
 
 	{"Data":
 		[
@@ -64,7 +64,7 @@ Where
 - Status = the status of the lead
 - CompanyName = the name of the company
 - EmailAddress = the last email address that visited from the company
-- PermaLink = a link the the company details
+- PermaLink = a link to the company details
 - AssignedToName = the name of the WOW user that is assigned the lead
 - AssignedToEmail = the email address of the WOW user that is assigned the lead
 - ClientId = the id of the client that the lead belongs to
