@@ -1,10 +1,10 @@
 #API Methods
 
 ###Clients
-The clients namespace handles information about clients that you have access too via the Api. The following methods are available
+The clients namespace handles information about clients that you have access to via the Api. The following methods are available
 
 >####/clients/available
-This method returns a list of clients that you have access too. The return will look like the following
+This method returns a list of clients that you have access to. The return will look like the following
 	
 	{"Data":
 		[
