@@ -69,7 +69,7 @@ Where
 - AssignedToEmail = the email address of the WOW user that is assigned the lead
 - ClientId = the id of the client that the lead belongs to
 
-If more than 60 minutes is requested you will get the following response
+If more than 60 minutes is requested you will get the following response, along with a 403 forbidden error if using HttpRequest
 
 	{
 	"Data":null,
