@@ -1,12 +1,4 @@
 #Return Types
 
-All of the API returns will be JSON. We do not support XML return types.
+All of the API returned by default will be JSON. You will need to change the header Content-Type to application/xml for Xml.
 
-The base of the return will be as follows
-
-	{
-	"Data":	[],
-	"Error":null
-	}
-
-Where *Data* holds the returned data and *Error* holds any error that is returned.
