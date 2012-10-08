@@ -15,7 +15,7 @@ Once you select this option you will be presented with the following form to fil
 
 A - The name of the server that will be using the Api
 
-B - The Ip Address that you will be contecting to the Api from.  
+B - The Ip Address that you will be connecting to the Api from.  
 	(**Note: This is the only Ip Address that you will be able to connect to the Api from**
 
 Once the form has been filled in and saved you will be presented with your Api Key
