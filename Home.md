@@ -1,5 +1,5 @@
 #WOW Analytics Api
-### Note: The WOW Analytics Api is still in Beta
+### Note: The WOW Analytics Api is still in Alpa
 
 ----------
 
