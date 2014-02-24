@@ -3,12 +3,9 @@
 
 ----------
 
-[[Setup]]
 
 [[Api Authentication]]
 
 [[Return Types]]
 
 [[Api Methods]]
-
-[[Samples]]

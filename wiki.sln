@@ -5,10 +5,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "md files", "md files", "{73
 	ProjectSection(SolutionItems) = preProject
 		Api-Authentication.md = Api-Authentication.md
 		Api-Methods.md = Api-Methods.md
+		Api-Versioning.md = Api-Versioning.md
 		Home.md = Home.md
 		Return-Types.md = Return-Types.md
-		Samples.md = Samples.md
-		Setup.md = Setup.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "img", "img", "{072245DB-4FE5-4A58-8888-930C5EBFD0BF}"
