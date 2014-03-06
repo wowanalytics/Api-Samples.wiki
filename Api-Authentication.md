@@ -13,11 +13,7 @@ To authenticate using the header (recommended method), you need to add the follo
     _username: {your username}
     _password: {your password}
 
-#### Query String Authentication
 
-To authenticate using the Query String you need to add the following Query String value to all your requests
-
-    _username={your username}&_password={your password}
 
 
 
