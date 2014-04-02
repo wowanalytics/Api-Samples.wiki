@@ -379,6 +379,7 @@ returns the tracked links captured in the system. **NOTE: This needs to be enabl
 			"processId": "5cb66868-771e-49b2-9123-a8390ef7a582",
 			"trackedLinks": [
 				{
+					"linkId": "5b3fc1e3-4783-44e2-9f10-f5e659e58065",
 					"title": "sample string 1",
 					"url": "sample string 2",
 					"categories": [
@@ -402,6 +403,7 @@ returns the tracked links captured in the system. **NOTE: This needs to be enabl
 					"emailAddress": "sample string 15"
 				},
 				{
+					"linkId": "5b3fc1e3-4783-44e2-9f10-f5e659e58025",
 					"title": "sample string 1",
 					"url": "sample string 2",
 					"categories": [
@@ -431,6 +433,7 @@ returns the tracked links captured in the system. **NOTE: This needs to be enabl
 Where
 **processId** the id of this call. Required for the  [markprocessed call](#wiki-clientclientidtrackedlinksmarkprocessedprocessid)
 **trackedLinks** array of tracked links recorded  
+	**linkId** unique identifier for the tracked link
 	**title** is the page title  
 	**url** is the page url  
 	**categories** is an array of categories that the page is assigned to within WOW  
