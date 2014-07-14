@@ -342,23 +342,43 @@ Company informaion is obtained by the following methods
 >####/client/{clientId}/company/{leadId}
 returns the requested company information for the lead
 
-		{
-			"name": "sample string 1",
-			"domain": "sample string 2",
-			"city": "sample string 3",
-			"county": "sample string 4",
-			"postCode": "sample string 5",
-			"country": "sample string 6",
-			"employees": "sample string 7",
-			"industrySector": {
-				"sicCode": "sample string 1",
-				"level1": "sample string 2",
-				"level2": "sample string 3",
-				"level3": "sample string 4"
-			},
-			"region": "sample string 8",
-			"phoneNumber": "sample string 9"
-}
+    {
+        "name": "Communigator Limited",
+        "domain": "communigator.co.uk",
+        "city": "Guildford",
+        "county": "Surrey",
+        "postCode": "GU2 8XP",
+        "country": "United Kingdom",
+        "employees": "35",
+        "industries": [
+            {
+                "name": "Advertising & Marketing",
+                "level1": "Bizservice",
+                "level2": "Marketing",
+                "level3": null
+            },
+            {
+                "name": "Business Services",
+                "level1": "Bizservice",
+                "level2": null,
+                "level3": null
+            },
+            {
+                "name": "Custom Software & Technical Consulting",
+                "level1": "Software",
+                "level2": "Consulting",
+                "level3": null
+            },
+            {
+                "name": "Software",
+                "level1": "Software",
+                "level2": null,
+                "level3": null
+            }
+        ],
+        "phoneNumber": null,
+        "companyDescription": "CommuniGator Ltd has a characteristically fresh approach; treat email marketing with the attention it deserves, and your audience will do the same. The features and functions of CommuniGator's digital marketing software (GatorMail) have been developed to make the marketers job easier and more effective. We work very closely with the Institute of Direct Marketing and the Direct Marketing Association to ensure our methods and practices are in line with best practice. Established in 2005, CommuniGator has rapidly become one of the leading email marketing software providers in the UK. Hundreds of companies rely on CommuniGator for on-demand, on-premise or fully managed email marketing solutions, including companies such as British Sugar, Visit Britain, Aspire Technology, La Manga Rentals and Jordans. \n\nWe will take into account your budget, listen to your objectives and requirements and advise on the right solution to deliver exactly what you need. Call us now on 01483 698270 to unleash the potential of email marketing for your business. "
+    }
 
 
 Where
@@ -368,9 +388,10 @@ Where
 **county** the county the company is base in (if known)  
 **postcode** the postcode for the company (if known)  
 **employees** the employee band range (if known)  
-**industrySector** the industry sector that the company belongs to (if known)  
+**industries** the industrys that the company belongs to (if known)  
 **region** the region of the company (if known)  
 **phoneNumber** the companies phone number (if known)  
+**companyDescription** descripton for the company
 
 >####/client/{clientId}/trackedlinks/{take}
 returns the tracked links captured in the system. **NOTE: This needs to be enabled, please contact sales**
