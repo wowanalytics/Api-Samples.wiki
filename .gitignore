@@ -28,6 +28,7 @@ obj/
 [Rr]elease*/
 _ReSharper*/
 [Tt]est[Rr]esult*
+.idea
 
 #Allow NuGet.exe (do not ignore)
 !.nuget/NuGet.exe

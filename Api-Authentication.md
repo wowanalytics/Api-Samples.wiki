@@ -1,13 +1,10 @@
 # Authentication #
 
-In order to authenticate with the Api you need to pass your Api key. This can be done in one of 2 ways.
-
-- Via Http Header
-- Via Query String
+In order to authenticate with the Api you need to pass your username and password in the Http Header.
 
 #### Http Header
 
-To authenticate using the header (recommended method), you need to add the following Http Header to your request
+To authenticate using the header, you need to add the following Http Header to your request
 
 
     _username: {your username}
