@@ -132,7 +132,7 @@ The **Max** allowed number of minutes is 60. You will get a 404 response for any
 ]
 ```
 
-Returns an array of [Leads](Model#Lead)
+Returns an array of [Leads](Models#lead)
 
 
 >####/client/{clientId}/leads/{type}/{startDate}/{endDate}/{page}/{take}
@@ -222,7 +222,7 @@ This method gets the leads from the specified date range, for the requested lead
 
 Where
 
-**data** an array of [Leads](Model#Lead)
+**data** an array of [Leads](Models#lead)  
 **pageCount** the number of pages available  
 **totalItemCount** the total number of leads found  
 **pageIndex** the index of the current page `(zero based)`  
@@ -297,4 +297,4 @@ returns the requested lead id
 }
 ```  
 
-Returns a [Lead](Model#Lead)
+Returns a [Lead](Models#lead)
