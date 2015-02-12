@@ -158,3 +158,47 @@
 **assignedDate** the date and time that the lead was last assigned  
 **firstVisit** the date and time of the leads first visit. For older leads this could be _null_  
 **company** the [Comapny](Model#Company) that the lead is for _Note this can be null_  
+
+#Tracked Link
+```javascript
+{
+"linkId": "00000000-0000-0000-0000-000000000000",
+"title": "Home",
+"url": "http://domain.com/homepage",
+"categories": [],
+"visited": "2015-02-12T14:32:13",
+"pageType": "Page",
+"leadId": "00000000-0000-0000-0000-000000000000",
+"refererUrl": "",
+"webBrowser": "IE 11.0 ",
+"campaign": "The Camapign",
+"pageScore": 1,
+"source": "GatorMail",
+"medium": "Email",
+"term": "Accessed",
+"contactId": "00000000-0000-0000-0000-000000000000",
+"crmPersonId": "xxxx",
+"crmType": "CONTACT",
+"crmAccountId": "",
+"emailAddress": "auser@adomain.com"
+}
+```
+**linkId** unique id for the link  
+**title** the title of the page viewed  
+**url** the url of the page viewd  
+**categories** array of strings, containing the categories that the page is in  
+**visited** the date time of when the page was viewed  
+**pageType** the type of page viewed  
+**leadId** the id of the lead that viewed the page  
+**refererUrl** the referrer Url  
+**webBrowser** the web browser used to view the page  
+**campaign** the campaign, this could be the utm_campaign value or the Communigator camapaign  
+**pageScore** the score of the page when viewed  
+**source** the utm_source  
+**medium** the utm_medium  
+**term** the utm_term  
+**contactId** the id of the contact lead that viewed the page  
+**crmPersonId** if the link is from a Communigator campaign this is the CRM id provided  
+**crmType** this is the CRM type provided by Communigator  
+**crmAccountId** this is the CRM account Id provided by Communigator  
+**emailAddress** if the email address of the contact viewing the page
