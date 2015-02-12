@@ -1,11 +1,11 @@
 #Clients
 
 
->####/clients
+####/clients
 This method returns a list of clients that you have access to. The return will look like the following
 see 
 
-```JSON
+```javascript
 [
     {
         "id": "157a7a31-464b-4ec8-a48d-dd16c3e72ce6",
@@ -28,6 +28,7 @@ see
             ]
     }
 ]
+
 ```
 
 **id** the client id  
@@ -40,11 +41,11 @@ see
 >####/client/{clientId}
 This method returns details about the selected client. The return will look like the following
 
-```JSON
+```javascript
 {
-    "id":"157a7a31-464b-4ec8-a48d-dd16c3e72ce6",
-    "name":"{{Client Name within WOW}}",
-    "accountExpiry": "2019-01-01T00:00:00",
+    'id':'157a7a31-464b-4ec8-a48d-dd16c3e72ce6',
+    'name':'{{Client Name within WOW}}',
+    'accountExpiry': '2019-01-01T00:00:00',
     "companyVisitsToday":6,
     "companyVisitsThisMonth":71
     "trackingCode": "sample string 3",
