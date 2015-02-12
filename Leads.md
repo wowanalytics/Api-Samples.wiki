@@ -48,6 +48,9 @@ Where
 This method gets the latest leads within the supplied number of miniutes. 
 The **Max** allowed number of minutes is 60. You will get a 404 response for anything above this
 
+**{minutes}** the last number of minutes to get the data for (_Max_ 60)  
+**{numberToGet}** the number of leads to get
+
 ```javascript
 [
     {
