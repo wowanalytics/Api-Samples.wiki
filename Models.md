@@ -65,7 +65,7 @@
 **country** the company country  
 **region** the region if known  
 **employees** the band of employees  
-**industries** array or [Industry](#Industry) that the company is in  
+**industries** array or [Industry](#industry) that the company is in  
 **phoneNumber** company telephone number is known  
 **companyDescription** the company description  
 **revenue** the revenue band of the company  
@@ -150,14 +150,14 @@
 **status** the lead status  
 **companyName** the name of the company (will be "No Company" if the lead is a contact and is not associated with a company)  
 **permaLink** the URL to the view the permalink for the lead  
-**assignedTo** array of [User](Models#User) that the lead is assigned to  
+**assignedTo** array of [User](Models#user) that the lead is assigned to  
 **emailAddress** the last email address picked up for the company  
 **clientId** the client id that the lead belongs to (will be the same as the client id passed in)  
 **lastVisit** the date and time of the last recorded visit  
 **leadBand** the lead band the lead is in based on the total score  
 **assignedDate** the date and time that the lead was last assigned  
 **firstVisit** the date and time of the leads first visit. For older leads this could be _null_  
-**company** the [Comapny](Model#Company) that the lead is for _Note this can be null_  
+**company** the [Company](#company) that the lead is for _Note this can be null_  
 
 #Tracked Link
 ```javascript
@@ -185,7 +185,7 @@
 ```
 **linkId** unique id for the link  
 **title** the title of the page viewed  
-**url** the url of the page viewd  
+**url** the url of the page viewed  
 **categories** array of strings, containing the categories that the page is in  
 **visited** the date time of when the page was viewed  
 **pageType** the type of page viewed  
