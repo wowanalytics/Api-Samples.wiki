@@ -6,21 +6,21 @@ PURL's are managed via the following methods
 Post values
 ```json
 {
-  "url": "string",
-  "shortCode": "string",
-  "frameOptionsDeny": true,
-  "message": "string"
+    "url": "string",
+    "shortCode": "string",
+    "frameOptionsDeny": true,
+    "message": "string"
 }
 ```
 
 returns types of lead in the system with a count of how many there are of that type
 
-```javascript
+```json
 {
-   "url": "http://shortdomain.td/1gn5yt2",
-   "shortCode": "1gn5yt2",
-   "frameOptionsDeny": false,
-   "message": null
+    "url": "http://shortdomain.td/1gn5yt2",
+    "shortCode": "1gn5yt2",
+    "frameOptionsDeny": false,
+    "message": null
 }
 ```
 
