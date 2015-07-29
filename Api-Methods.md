@@ -28,3 +28,8 @@ Methods for obtaining system settings
 
 >####/settings/leadtypes
 returns a list of available lead types as an array of strings
+
+###PURL (Personal URL)
+Used to create PURLS from WOW
+
+[[PURL]]
