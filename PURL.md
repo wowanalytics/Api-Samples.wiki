@@ -13,7 +13,7 @@ Post values
 }
 ```
 
-returns types of lead in the system with a count of how many there are of that type
+returns the Purl details
 
 ```json
 {
