@@ -356,6 +356,126 @@ Where
 **firstItemOnPage** the index of the first item on the page in relation to the complete resultset `(one based)`  
 **lastItemOnPage** the index of the last item on the page in relation to the complete resultset `(one based)`  
 
+>####/client/{clientId}/leads/search/{types}/{page}/{take}?startDate={startDate}&endDate={endDate}
+**Method**: POST
+
+This method gets the leads from the specified date range, for the requested lead type
+**{type}** a comma separated list of lead types to return    
+**{page}** the page to get  
+**{take}** the number of leads to get per page
+**{startDate}** the date and time to get the leads from (in the format yyyy-mm-ddTHH:mm)  
+**{endDate}** the date and time to get the leads too (in the format of yyyy-mm-ddTHH:mm)
+
+**NOTE:** The max search time is the last 7 days.
+
+Post values
+```json
+{
+    "SearchType": "Page",
+    "Search": "home",
+    "Utm": {
+        "UtmName": "",
+        "UtmMedium": "",
+        "UtmSource": "",
+        "UtmTerm": "",
+        "UtmContent": ""
+        }
+}
+```
+
+Returns an paged array of [Leads](Models#lead)
+
+```json
+{
+"data": [
+	"id": "00000000-0000-0000-0000-000000000000",
+	"totalScore": 20,
+	"type": "Lead",
+	"status": "Open",
+	"companyName": "Communigator Limited",
+	"permaLink": "https://app.wowanalytics.co.uk/Permalink/Company/00000000-0000-0000-0000-000000000000",
+	"assignedTo": [
+					{
+						"name": "A Sales",
+						"emailAddress": "a.sales@wowanalytics.co.uk"
+					}
+				],
+	"emailAddress": "auser@communigator.co.uk",
+	"clientId": "00000000-0000-0000-0000-000000000000",
+	"lastVisit": "2015-02-12T10:18:22",
+	"leadBand": "Hot",
+	"assignedDate": "2014-03-05T14:07:45",
+	"firstVisit": "2014-11-12T15:17:09",
+	"company": {
+		"name": "Communigator Limited",
+		"domain": "communigator.co.uk",
+		"street": "The Old Byre, Peper Harow",
+		"city": "Godalming",
+		"county": "Surrey",
+		"postCode": "GU2 8PR",
+		"country": "United Kingdom",
+		"region": "South East",
+		"employees": "20 - 50",
+		"industries": [
+			{
+				"name": "Advertising & Marketing",
+				"level1": "Bizservice",
+				"level2": "Marketing",
+				"level3": null
+			},
+			{
+				"name": "Business Services",
+				"level1": "Bizservice",
+				"level2": null,
+				"level3": null
+			},
+			{
+				"name": "Custom Software & Technical Consulting",
+				"level1": "Software",
+				"level2": "Consulting",
+				"level3": null
+			},
+			{
+				"name": "Software",
+				"level1": "Software",
+				"level2": null,
+				"level3": null
+			}
+		],
+		"phoneNumber": "+44 1483 698270",
+		"companyDescription": "CommuniGator Ltd has a characteristically fresh approach; treat email marketing with the attention it deserves, and your audience will do the same. The features and functions of CommuniGator's digital marketing software (GatorMail) have been developed to make the marketers job easier and more effective. We work very closely with the Institute of Direct Marketing and the Direct Marketing Association to ensure our methods and practices are in line with best practice. Established in 2005, CommuniGator has rapidly become one of the leading email marketing software providers in the UK. Hundreds of companies rely on CommuniGator for on-demand, on-premise or fully managed email marketing solutions, including companies such as British Sugar, Visit Britain, Aspire Technology, La Manga Rentals and Jordans. \n\nWe will take into account your budget, listen to your objectives and requirements and advise on the right solution to deliver exactly what you need. Call us now on 01483 698270 to unleash the potential of email marketing for your business. ",
+		"revenue": "$1M to $5M"
+	},.....
+],
+    "pageCount": 1,
+    "totalItemCount": 20,
+    "pageIndex": 0,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "hasPreviousPage": false,
+    "hasNextPage": false,
+    "isFirstPage": true,
+    "isLastPage": true,
+    "firstItemOnPage": 1,
+    "lastItemOnPage": 20
+}
+```
+
+Where
+
+**data** an array of [Leads](Models#lead)  
+**pageCount** the number of pages available  
+**totalItemCount** the total number of leads found  
+**pageIndex** the index of the current page `(zero based)`  
+**pageNumber** the number of the current page  
+**pageSize** how many leads are contained on the current page  
+**hadPreviousPage** is a previous page available  
+**hasNextPage** is there another page to request  
+**isFirstPage** is this the first page in the available results  
+**isLastPage** is this the past page in the available results  
+**firstItemOnPage** the index of the first item on the page in relation to the complete resultset `(one based)`  
+**lastItemOnPage** the index of the last item on the page in relation to the complete resultset `(one based)`  
+
 
 >####/client/{clientId}/lead/{leadId}
 **Method**: GET
