@@ -32,7 +32,11 @@ Repeated call to this method without calling the [markprocessed call](#tracked-l
 	"crmPersonId": "xxxx",
 	"crmType": "CONTACT",
 	"crmAccountId": "",
-	"emailAddress": "auser@adomain.com"
+	"emailAddress": "auser@adomain.com",
+        "personId": 0,
+        "custom1": "sample string",
+        "custom2": "sample string",
+        "custom3": "sample string",
 	},....
     ]
 }
