@@ -181,6 +181,10 @@
 "crmType": "CONTACT",
 "crmAccountId": "",
 "emailAddress": "auser@adomain.com"
+"personId": 0,
+"custom1": "sample string 17",
+"custom2": "sample string 18",
+"custom3": "sample string 19"
 }
 ```
 **linkId** unique id for the link  
@@ -202,3 +206,7 @@
 **crmType** this is the CRM type provided by Communigator  
 **crmAccountId** this is the CRM account Id provided by Communigator  
 **emailAddress** if the email address of the contact viewing the page
+**personId** is the id of the contact in Communigator
+**custom1** is the custom 1 value sent using the tracking script
+**custom2** is the custom 2 value sent using the tracking script
+**custom3** is the custom 3 value sent using the tracking script
