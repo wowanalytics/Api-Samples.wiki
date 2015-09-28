@@ -366,8 +366,10 @@ This method gets the leads from the specified date range, for the requested lead
 **{startDate}** the date and time to get the leads from (in the format yyyy-mm-ddTHH:mm)  
 **{endDate}** the date and time to get the leads too (in the format of yyyy-mm-ddTHH:mm)
 
-**NOTE:** The max search time is the last 7 days.
-When searching for a URL the domain part will be ignored. I
+**NOTE:** 
+* The max search time is the last 7 days.
+* When searching for a URL the domain part will be ignored.
+
 
 Post values
 ```json
