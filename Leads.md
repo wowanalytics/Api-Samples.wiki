@@ -251,18 +251,38 @@ This method gets the leads from the specified date range, for the requested lead
 Post values
 ```json
 {
-    "SearchType": "Page",
-    "Search": "home",
-    "Utm": {
-        "UtmName": "",
-        "UtmMedium": "",
-        "UtmSource": "",
-        "UtmTerm": "",
-        "UtmContent": ""
+    "searchType": "Page",
+    "search": "home",
+    "utm": {
+        "utmName": "",
+        "utmMedium": "",
+        "utmSource": "",
+        "utmTerm": "",
+        "utmContent": ""
         }
+    "matchType": "Anywhere",
+   
 }
 ```
 
+```
+searchType:  is one of the following values
+	Page : search value in the url domain is ignored
+	Keyword : search for a keyword
+	PPC : search for PPC keyword
+search : text to search for
+utm
+	utmName : the utm_campaign value to search for
+	utmMedium: the utm_medium  value to search for
+	utmSource : the utm_source value to search for
+	utmTerm : the utm_term value to search for
+	utmContent : the utm_content value to search for
+matchType : is
+	Exact : search for an exact match
+	Anywhere : search for the chosen value anywhere
+	Start : search for the chosen value at the start
+	End : search for the chosen value at the end
+```
 Returns an paged array of [Leads](Models#lead)
 
 ```json
@@ -384,6 +404,24 @@ Post values
         "UtmContent": ""
         }
 }
+```
+```
+searchType:  is one of the following values
+	Page : search value in the url domain is ignored
+	Keyword : search for a keyword
+	PPC : search for PPC keyword
+search : text to search for
+utm
+	utmName : the utm_campaign value to search for
+	utmMedium: the utm_medium  value to search for
+	utmSource : the utm_source value to search for
+	utmTerm : the utm_term value to search for
+	utmContent : the utm_content value to search for
+matchType : is
+	Exact : search for an exact match
+	Anywhere : search for the chosen value anywhere
+	Start : search for the chosen value at the start
+	End : search for the chosen value at the end
 ```
 
 Returns an paged array of [Leads](Models#lead)
