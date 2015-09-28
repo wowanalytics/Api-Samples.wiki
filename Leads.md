@@ -394,15 +394,17 @@ This method gets the leads from the specified date range, for the requested lead
 Post values
 ```json
 {
-    "SearchType": "Page",
-    "Search": "home",
-    "Utm": {
-        "UtmName": "",
-        "UtmMedium": "",
-        "UtmSource": "",
-        "UtmTerm": "",
-        "UtmContent": ""
+    "searchType": "Page",
+    "search": "home",
+    "utm": {
+        "utmName": "",
+        "utmMedium": "",
+        "utmSource": "",
+        "utmTerm": "",
+        "utmContent": ""
         }
+    "matchType": "Anywhere",
+   
 }
 ```
 ```
